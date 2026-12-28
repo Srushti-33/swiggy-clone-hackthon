@@ -1,6 +1,5 @@
 # swiggy-clone-hackthon
 This project is a Swiggy-inspired food delivery web application created for a hackathon. It replicates the essential features of Swiggy while introducing unique enhancements developed by me to improve **health awareness**, **usability**, and **user accessibility** .
-
 ---
 ## ✨ Features I Implemented
 
