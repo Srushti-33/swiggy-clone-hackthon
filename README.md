@@ -1,5 +1,5 @@
 # swiggy-clone-hackthon
-This project is a Swiggy-inspired food delivery web application created for a hackathon. It replicates the essential features of Swiggy while introducing unique enhancements developed by me to improve **health awareness**, **usability**, and **user accessibility**.
+This project is a Swiggy-inspired food delivery web application created for a hackathon. It replicates the essential features of Swiggy while introducing unique enhancements developed by me to improve **health awareness**, **usability**, and **user accessibility** .
 
 ---
 
@@ -43,3 +43,4 @@ These features are fully functional and can be toggled instantly by clicking the
 - `vegan.html` – Vegan meals listing (to be populated).
 - `diet.html` – Diet meals with calorie info (to be populated).
 - `split_bill.html` – Bill splitting utility (to be implemented or linked).
+
